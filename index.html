@@ -2,7 +2,15 @@
 <html lang="ru">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <meta name="theme-color" content="#141a22" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="Telegram" />
+  <link rel="manifest" href="./manifest.json" />
+  <link rel="icon" type="image/png" href="./icon.png" />
+  <link rel="apple-touch-icon" href="./icon.png" />
   <title>Telegram</title>
   <style>
     :root {
@@ -189,8 +197,8 @@
 
     /* ==================== ШАПКА ==================== */
     .topbar {
-      height: 58px;
-      min-height: 58px;
+      height: 54px;
+      min-height: 54px;
       padding: 0 12px;
       display: flex;
       align-items: center;
@@ -218,8 +226,8 @@
     }
 
     .topbar-title {
-      font-size: 20px;
-      font-weight: 700;
+      font-size: 19px;
+      font-weight: 600;
       letter-spacing: -0.2px;
       white-space: nowrap;
       overflow: hidden;
@@ -228,31 +236,31 @@
 
     .pill-group-top {
       background: linear-gradient(145deg, rgba(255, 255, 255, 0.14), rgba(255, 255, 255, 0.04));
-      backdrop-filter: blur(30px) saturate(210%);
-      -webkit-backdrop-filter: blur(30px) saturate(210%);
-      border: 1px solid rgba(255, 255, 255, 0.2);
-      border-radius: 22px;
+      backdrop-filter: blur(28px) saturate(200%);
+      -webkit-backdrop-filter: blur(28px) saturate(200%);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      border-radius: 20px;
       display: inline-flex;
       align-items: center;
-      padding: 2px 4px;
-      box-shadow: 0 10px 28px rgba(0, 0, 0, 0.32), inset 0 1px 0 rgba(255, 255, 255, 0.28);
+      padding: 2px 3px;
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.28), inset 0 1px 0 rgba(255, 255, 255, 0.24);
     }
 
     .round-btn-top {
-      width: 42px;
-      height: 42px;
+      width: 38px;
+      height: 38px;
       border-radius: 50%;
-      border: 1px solid rgba(255, 255, 255, 0.2);
-      background: linear-gradient(145deg, rgba(255, 255, 255, 0.15), rgba(255, 255, 255, 0.04));
-      backdrop-filter: blur(30px) saturate(210%);
-      -webkit-backdrop-filter: blur(30px) saturate(210%);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      background: linear-gradient(145deg, rgba(255, 255, 255, 0.14), rgba(255, 255, 255, 0.04));
+      backdrop-filter: blur(28px) saturate(200%);
+      -webkit-backdrop-filter: blur(28px) saturate(200%);
       color: #ffffff;
       display: inline-flex;
       align-items: center;
       justify-content: center;
       cursor: pointer;
       flex-shrink: 0;
-      box-shadow: 0 10px 28px rgba(0, 0, 0, 0.32), inset 0 1px 0 rgba(255, 255, 255, 0.28);
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.28), inset 0 1px 0 rgba(255, 255, 255, 0.24);
       transition: transform 0.16s var(--ease-bounce), background-color 0.16s;
     }
 
@@ -262,8 +270,8 @@
     }
 
     .icon-btn {
-      width: 38px;
-      height: 38px;
+      width: 36px;
+      height: 36px;
       border-radius: 50%;
       border: none;
       background: transparent;
@@ -287,8 +295,8 @@
     }
 
     .icon-btn svg, .round-btn-top svg {
-      width: 21px;
-      height: 21px;
+      width: 19px;
+      height: 19px;
     }
 
     /* ==================== СКРОЛЛ-КОНТЕЙНЕР ==================== */
@@ -720,11 +728,11 @@
     }
 
     .avatar.lg {
-      width: 96px;
-      height: 96px;
-      font-size: 40px;
-      margin: 0 auto 12px;
-      box-shadow: 0 10px 26px rgba(57, 150, 238, 0.22);
+      width: 90px;
+      height: 90px;
+      font-size: 36px;
+      margin: 0 auto 10px;
+      box-shadow: 0 8px 22px rgba(0, 0, 0, 0.3);
     }
 
     .avatar.lg:active {
@@ -763,8 +771,8 @@
       position: relative;
       width: 100%;
       max-width: 340px;
-      height: 196px;
-      margin: 4px auto 6px;
+      height: 176px;
+      margin: 0 auto 4px;
       display: flex;
       align-items: center;
       justify-content: center;
@@ -775,8 +783,8 @@
       margin: 0;
       position: relative;
       z-index: 6;
-      border: 2px solid rgba(255, 255, 255, 0.18);
-      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.48);
+      border: 1.5px solid rgba(255, 255, 255, 0.12);
+      box-shadow: 0 10px 26px rgba(0, 0, 0, 0.42);
     }
 
     .nft-bubble-layer {
@@ -793,10 +801,10 @@
       position: absolute;
       top: 50%;
       left: 50%;
-      width: 48px;
-      height: 48px;
-      margin-top: -24px;
-      margin-left: -24px;
+      width: 44px;
+      height: 44px;
+      margin-top: -22px;
+      margin-left: -22px;
       border-radius: 50%;
       display: flex;
       align-items: center;
@@ -807,12 +815,12 @@
       transform: translate3d(0, 0, 0);
       backface-visibility: hidden;
       -webkit-backface-visibility: hidden;
-      background: radial-gradient(circle at 30% 25%, rgba(255, 255, 255, 0.22) 0%, rgba(255, 255, 255, 0.06) 58%, rgba(255, 255, 255, 0.02) 100%);
-      border: 1px solid rgba(255, 255, 255, 0.28);
+      background: radial-gradient(circle at 30% 25%, rgba(255, 255, 255, 0.2) 0%, rgba(255, 255, 255, 0.05) 58%, rgba(255, 255, 255, 0.02) 100%);
+      border: 1px solid rgba(255, 255, 255, 0.22);
       box-shadow:
-        0 6px 16px rgba(0, 0, 0, 0.28),
-        inset 0 1.5px 4px rgba(255, 255, 255, 0.36),
-        inset 0 -2px 5px rgba(255, 255, 255, 0.08);
+        0 4px 12px rgba(0, 0, 0, 0.24),
+        inset 0 1px 3px rgba(255, 255, 255, 0.32),
+        inset 0 -1.5px 4px rgba(255, 255, 255, 0.06);
     }
 
     .nft-bubble::before {
@@ -820,10 +828,10 @@
       position: absolute;
       top: 4px;
       left: 8px;
-      width: 14px;
-      height: 5px;
+      width: 12px;
+      height: 4px;
       border-radius: 50%;
-      background: rgba(255, 255, 255, 0.45);
+      background: rgba(255, 255, 255, 0.42);
       transform: rotate(-24deg);
       pointer-events: none;
       z-index: 2;
@@ -832,8 +840,8 @@
     .nft-bubble-art {
       position: relative;
       z-index: 1;
-      width: 32px;
-      height: 32px;
+      width: 28px;
+      height: 28px;
       display: flex;
       align-items: center;
       justify-content: center;
@@ -900,11 +908,11 @@
     #tabProfile.is-glass-bg .profile-pill,
     #tabProfile.is-glass-bg .ton-balance-pill,
     #tabProfile.is-glass-bg .sub-tabs-capsule {
-      background: linear-gradient(155deg, rgba(255, 255, 255, 0.11), rgba(255, 255, 255, 0.04)) !important;
-      backdrop-filter: blur(26px) saturate(190%);
-      -webkit-backdrop-filter: blur(26px) saturate(190%);
-      border-color: rgba(255, 255, 255, 0.18) !important;
-      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.22), inset 0 1px 0 rgba(255, 255, 255, 0.24) !important;
+      background: rgba(29, 37, 48, 0.62) !important;
+      backdrop-filter: blur(22px) saturate(180%);
+      -webkit-backdrop-filter: blur(22px) saturate(180%);
+      border-color: rgba(255, 255, 255, 0.09) !important;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.18) !important;
     }
 
     #tabProfile .topbar {
@@ -1165,32 +1173,31 @@
     /* ==================== НИЖНЯЯ НАВИГАЦИЯ ==================== */
     .bottom-nav {
       position: absolute;
-      left: 18px;
-      right: 18px;
-      bottom: 14px;
-      height: 66px;
-      background: linear-gradient(160deg, rgba(44, 56, 74, 0.62), rgba(18, 24, 34, 0.58));
-      backdrop-filter: blur(36px) saturate(220%);
-      -webkit-backdrop-filter: blur(36px) saturate(220%);
-      border: 1px solid rgba(255, 255, 255, 0.22);
-      border-radius: 33px;
+      left: 22px;
+      right: 22px;
+      bottom: 12px;
+      height: 58px;
+      background: rgba(26, 34, 44, 0.78);
+      backdrop-filter: blur(30px) saturate(200%);
+      -webkit-backdrop-filter: blur(30px) saturate(200%);
+      border: 1px solid rgba(255, 255, 255, 0.11);
+      border-radius: 29px;
       display: flex;
       align-items: center;
-      padding: 5px;
+      padding: 4px;
       z-index: 30;
-      box-shadow: 0 18px 42px rgba(0, 0, 0, 0.58), inset 0 1.5px 0 rgba(255, 255, 255, 0.32), inset 0 -1px 0 rgba(255, 255, 255, 0.08);
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.48), inset 0 1px 0 rgba(255, 255, 255, 0.14);
     }
 
     .nav-slider {
       position: absolute;
-      top: 5px;
-      bottom: 5px;
-      left: 5px;
-      width: calc(25% - 2.5px);
-      border-radius: 28px;
-      background: linear-gradient(145deg, rgba(105, 185, 255, 0.32), rgba(57, 150, 238, 0.14));
-      border: 1px solid rgba(160, 214, 255, 0.34);
-      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.35), 0 4px 14px rgba(57, 150, 238, 0.24);
+      top: 4px;
+      bottom: 4px;
+      left: 4px;
+      width: calc(25% - 2px);
+      border-radius: 25px;
+      background: rgba(66, 133, 204, 0.22);
+      border: 1px solid rgba(110, 180, 255, 0.16);
       transition: transform 0.3s var(--ease-spring);
       will-change: transform;
       pointer-events: none;
@@ -1202,13 +1209,13 @@
       height: 100%;
       border: none;
       background: transparent;
-      color: #cfd8e4;
-      border-radius: 27px;
+      color: #c3cedd;
+      border-radius: 24px;
       display: flex;
       flex-direction: column;
       align-items: center;
       justify-content: center;
-      font-size: 11px;
+      font-size: 10.5px;
       font-weight: 500;
       cursor: pointer;
       position: relative;
@@ -1221,7 +1228,7 @@
     }
 
     .nav-btn span {
-      margin-top: 3px;
+      margin-top: 2px;
     }
 
     .nav-btn.active {
@@ -1229,27 +1236,27 @@
     }
 
     .nav-btn svg {
-      width: 22px;
-      height: 22px;
+      width: 20px;
+      height: 20px;
       transition: transform 0.22s var(--ease-bounce);
     }
 
     .nav-btn.active svg {
-      transform: scale(1.06);
+      transform: scale(1.04);
     }
 
     .nav-badge {
       position: absolute;
-      top: 5px;
+      top: 4px;
       right: 17px;
       background-color: var(--accent);
       color: #ffffff;
       font-size: 10px;
       font-weight: 700;
-      min-width: 17px;
-      height: 17px;
+      min-width: 16px;
+      height: 16px;
       padding: 0 4px;
-      border-radius: 9px;
+      border-radius: 8px;
       display: flex;
       align-items: center;
       justify-content: center;
@@ -1257,12 +1264,12 @@
     }
 
     .nav-avatar {
-      width: 23px;
-      height: 23px;
+      width: 21px;
+      height: 21px;
       border-radius: 50%;
       background: linear-gradient(135deg, #62b1f6, #3d8de3);
       color: #ffffff;
-      font-size: 11px;
+      font-size: 10.5px;
       font-weight: 700;
       display: flex;
       align-items: center;
@@ -1286,18 +1293,18 @@
     }
 
     .card {
-      background: linear-gradient(160deg, rgba(33, 42, 55, 0.94), rgba(24, 31, 42, 0.94));
-      border: 1px solid rgba(255, 255, 255, 0.08);
-      border-radius: 20px;
-      margin: 0 12px 12px;
+      background: linear-gradient(155deg, rgba(35, 45, 59, 0.72), rgba(24, 31, 41, 0.78));
+      border: 1px solid rgba(255, 255, 255, 0.09);
+      border-radius: 16px;
+      margin: 0 12px 10px;
       overflow: hidden;
-      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.07);
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.22), inset 0 1px 0 rgba(255, 255, 255, 0.1);
     }
 
     .row {
       display: flex;
       align-items: center;
-      padding: 12px 16px;
+      padding: 10px 15px;
       cursor: pointer;
       position: relative;
       overflow: hidden;
@@ -1346,12 +1353,12 @@
     }
 
     .row-title {
-      font-size: 15.5px;
-      font-weight: 500;
+      font-size: 15px;
+      font-weight: 400;
     }
 
     .row-sub {
-      font-size: 13px;
+      font-size: 12.5px;
       color: var(--text-sec);
       margin-top: 2px;
       line-height: 1.3;
@@ -1375,12 +1382,12 @@
     /* ==================== ПРОФИЛЬ И БАЛАНС TON ==================== */
     .hero-block {
       text-align: center;
-      padding: 0 16px 14px;
+      padding: 0 14px 10px;
     }
 
     .hero-name {
-      font-size: 22px;
-      font-weight: 700;
+      font-size: 20px;
+      font-weight: 600;
       letter-spacing: -0.2px;
       display: inline-flex;
       align-items: center;
@@ -1388,48 +1395,48 @@
     }
 
     .hero-sub {
-      font-size: 13.5px;
+      font-size: 13px;
       color: var(--text-sec);
-      margin-top: 3px;
+      margin-top: 2px;
     }
 
     .profile-actions {
       display: flex;
       justify-content: space-between;
-      padding: 16px 12px 12px;
+      padding: 12px 0 8px;
     }
 
     .profile-pill {
-      width: 31.8%;
-      background: linear-gradient(155deg, rgba(38, 49, 64, 0.92), rgba(25, 33, 44, 0.92));
-      border: 1px solid rgba(255, 255, 255, 0.1);
-      border-radius: 18px;
-      padding: 12px 6px;
+      width: 32%;
+      background: linear-gradient(150deg, rgba(255, 255, 255, 0.11), rgba(255, 255, 255, 0.03));
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: 14px;
+      padding: 9px 6px;
       color: #ffffff;
       display: flex;
       flex-direction: column;
       align-items: center;
-      font-size: 12.5px;
+      font-size: 12px;
       font-weight: 500;
       cursor: pointer;
       position: relative;
       overflow: hidden;
-      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.22), inset 0 1px 0 rgba(255, 255, 255, 0.12);
+      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.22), inset 0 1px 0 rgba(255, 255, 255, 0.16);
       transition: transform 0.16s var(--ease-bounce), background-color 0.16s;
     }
 
     .profile-pill span {
-      margin-top: 6px;
+      margin-top: 4px;
     }
 
     .profile-pill:active {
-      transform: scale(0.94);
+      transform: scale(0.95);
       background-color: var(--bg-surface-2);
     }
 
     .profile-pill svg {
-      width: 21px;
-      height: 21px;
+      width: 19px;
+      height: 19px;
       color: #ffffff;
     }
 
@@ -1438,22 +1445,22 @@
       flex-wrap: wrap;
       justify-content: center;
       align-items: center;
-      margin-top: 4px;
+      margin-top: 2px;
     }
 
     .ton-balance-pill {
       display: inline-flex;
       align-items: center;
-      background: linear-gradient(145deg, rgba(38, 49, 64, 0.92), rgba(24, 32, 43, 0.92));
-      border: 1px solid rgba(255, 255, 255, 0.11);
-      border-radius: 18px;
-      padding: 6px 13px;
-      font-size: 13px;
-      font-weight: 600;
-      color: #ffffff;
+      background: linear-gradient(150deg, rgba(255, 255, 255, 0.11), rgba(255, 255, 255, 0.03));
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: 14px;
+      padding: 4px 11px;
+      font-size: 12.5px;
+      font-weight: 500;
+      color: #d8e2ef;
       cursor: pointer;
-      margin: 3px 4px;
-      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.12);
+      margin: 2px 4px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2), inset 0 1px 0 rgba(255, 255, 255, 0.15);
       transition: transform 0.16s var(--ease-bounce), background-color 0.16s;
     }
 
@@ -1550,36 +1557,34 @@
     }
 
     .sub-tabs-capsule {
-      background: linear-gradient(155deg, rgba(38, 49, 64, 0.78), rgba(22, 29, 39, 0.74));
-      backdrop-filter: blur(22px) saturate(180%);
-      -webkit-backdrop-filter: blur(22px) saturate(180%);
+      background: linear-gradient(150deg, rgba(255, 255, 255, 0.1), rgba(255, 255, 255, 0.03));
       border: 1px solid rgba(255, 255, 255, 0.12);
-      border-radius: 22px;
-      padding: 4px;
+      border-radius: 20px;
+      padding: 3px;
       display: inline-flex;
-      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.24), inset 0 1px 0 rgba(255, 255, 255, 0.16);
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.14);
     }
 
     .ton-diamond {
       display: inline-flex;
       align-items: center;
       color: var(--ton-blue);
-      margin: 0 5px;
+      margin: 0 4px;
     }
 
     .sub-tabs-wrap {
       display: flex;
       justify-content: center;
-      padding: 4px 14px 12px;
+      padding: 2px 12px 10px;
     }
 
     .sub-tab-btn {
-      padding: 8px 16px;
-      border-radius: 18px;
+      padding: 6px 14px;
+      border-radius: 16px;
       border: none;
       background: transparent;
       color: var(--text-sec);
-      font-size: 13.5px;
+      font-size: 13px;
       font-weight: 600;
       cursor: pointer;
       transition: background-color 0.2s, color 0.2s, transform 0.14s var(--ease-bounce);
@@ -1592,7 +1597,7 @@
     .sub-tab-btn.active {
       background: linear-gradient(145deg, rgba(85, 171, 255, 0.26), rgba(57, 150, 238, 0.14));
       color: var(--accent-bright);
-      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.16);
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.18);
     }
 
     .add-post-center-btn {
@@ -3474,13 +3479,13 @@
               </div>
               <div class="row-body">
                 <div class="row-title">Энергосбережение</div>
-                <div class="row-sub">Экономия энергии при низком заряде</div>
+                <div class="row-sub">Оптимизация анимаций и заряда</div>
               </div>
             </div>
 
             <div class="row" onclick="openSettingDetail('language')">
-              <div class="row-icon" style="background:#9457eb;">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a13 13 0 0 1 0 18M12 3a13 13 0 0 0 0 18"/></svg>
+              <div class="row-icon" style="background:#7d66e8;">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M2 12h20M12 3a15 15 0 0 1 0 18M12 3a15 15 0 0 0 0 18"/></svg>
               </div>
               <div class="row-body">
                 <div class="row-title">Язык</div>
@@ -3532,12 +3537,12 @@
             </div>
 
             <div class="row hidden" id="settingsAdminRow" onclick="openAdminScreen()">
-              <div class="row-icon" style="background: linear-gradient(135deg, #ff5f6d, #ffc371);">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 2l8 4v6c0 5-3.5 9.2-8 10-4.5-.8-8-5-8-10V6l8-4z"/><path d="M9 12l2 2 4-4"/></svg>
+              <div class="row-icon" style="background: linear-gradient(135deg, #f5b427, #d97706);">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C7.03 2 3 5.8 3 10.5c0 2.9 1.54 5.46 3.9 7v2.5c0 .55.45 1 1 1h1.6v-2h1.5v2h2v-2h1.5v2h1.6c.55 0 1-.45 1-1v-2.5c2.36-1.54 3.9-4.1 3.9-7C21 5.8 16.97 2 12 2zm-3.2 10.5a1.7 1.7 0 1 1 0-3.4 1.7 1.7 0 0 1 0 3.4zm6.4 0a1.7 1.7 0 1 1 0-3.4 1.7 1.7 0 0 1 0 3.4z"/></svg>
               </div>
               <div class="row-body">
-                <div class="row-title">Админ-панель</div>
-                <div class="row-sub">Выдача ★, TON, NFT, Premium, галочки</div>
+                <div class="row-title" style="color:#ffd875; font-weight:600;">Админ-панель</div>
+                <div class="row-sub">Управление балансом, NFT и значками</div>
               </div>
             </div>
           </div>
@@ -3545,8 +3550,8 @@
           <div class="card">
             <div class="row no-icon" onclick="confirmResetApp()">
               <div class="row-body">
-                <div class="row-title" style="color: var(--danger);">Сбросить данные</div>
-                <div class="row-sub">Очистить локальную базу и выйти к регистрации</div>
+                <div class="row-title" style="color: var(--danger);">Сбросить все данные</div>
+                <div class="row-sub">Очистить локальное хранилище</div>
               </div>
             </div>
           </div>
@@ -3597,7 +3602,7 @@
               </button>
             </div>
 
-            <!-- Плашка Музыки, Баланса TON и Фона -->
+            <!-- Плашка Музыки и Баланса строго по центру -->
             <div class="profile-meta-pills">
               <div class="ton-balance-pill hidden" id="profileMusicPill" onclick="showToast('Сейчас играет: ' + curUser().musicTrack)">
                 <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#55abff" stroke-width="2.2" style="margin-right:6px;"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
@@ -3609,12 +3614,8 @@
                 <span class="ton-diamond">
                   <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M12 3L3 8l9 13 9-13-9-5zm0 2.4L17.6 8.5 12 16.8 6.4 8.5 12 5.4z"/></svg>
                 </span>
-                <span id="profileTonVal">0.029</span>
+                <span id="profileTonVal" style="color:#ffffff; font-weight:600;">0.029</span>
                 <span style="margin-left: 5px; color: var(--text-sec);">›</span>
-              </div>
-              <div class="ton-balance-pill" onclick="openProfileBgPicker()">
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#55abff" stroke-width="2" style="margin-right:6px;"><circle cx="12" cy="12" r="9"/><path d="M12 3v9l6.4 6.4"/></svg>
-                <span>Фон профиля</span>
               </div>
             </div>
           </div>
@@ -5124,9 +5125,18 @@
     }
   }
 
+  function registerPwaServiceWorker() {
+    try {
+      if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost')) {
+        navigator.serviceWorker.register('./sw.js').catch(function () {});
+      }
+    } catch (e) {}
+  }
+
   /* ==================== ИНИЦИАЛИЗАЦИЯ ==================== */
   function init() {
     try {
+      registerPwaServiceWorker();
       buildNumpad('phoneNumpad', onPhoneKey);
       buildNumpad('codeNumpad', onCodeKey);
       buildEmojiTray();
@@ -5231,6 +5241,7 @@
       ['', ''], ['0', '+'], ['back', '']
     ];
     var box = document.getElementById(containerId);
+    if (!box) return;
     box.innerHTML = '';
     for (var i = 0; i < keys.length; i++) {
       (function (pair) {
@@ -5877,7 +5888,7 @@
   }
 
   function openProfileBgPicker() {
-    var curId = curUser().profileBg || 'default';
+    var curId = curUser().profileBg || 'transparent';
     var html = '<div class="dialog-title">Фон профиля</div><div class="dialog-text">Выберите цвет фона для вашего профиля:</div><div class="bg-swatch-grid">';
     for (var i = 0; i < PROFILE_THEMES.length; i++) {
       var t = PROFILE_THEMES[i];
@@ -5913,16 +5924,16 @@
     }
 
     // Фиксированные «опорные» точки строго вокруг аватарки (радиус > 88px, никогда не залетают на фото)
-    // Фиксированные «опорные» точки строго вокруг аватарки (радиус > 88px, не обрезаются сверху и не залетают на фото)
+    // Фиксированные «опорные» точки строго вокруг аватарки (радиус > 88px, не перекрывают друг друга и не залетают на фото)
     var anchors = [
-      { x: -116, y: -38, ax: 9,  ay: 9,  sx: 0.9,  sy: 1.35 },
-      { x: 116,  y: -36, ax: 10, ay: 9,  sx: 1.05, sy: 1.25 },
-      { x: -126, y: 18,  ax: 8,  ay: 11, sx: 0.85, sy: 1.4  },
-      { x: 126,  y: 20,  ax: 9,  ay: 10, sx: 0.95, sy: 1.3  },
-      { x: -92,  y: 62,  ax: 10, ay: 7,  sx: 1.1,  sy: 1.15 },
-      { x: 92,   y: 62,  ax: 10, ay: 8,  sx: 1.0,  sy: 1.2  },
-      { x: -76,  y: -52, ax: 8,  ay: 6,  sx: 0.95, sy: 1.1  },
-      { x: 76,   y: -52, ax: 8,  ay: 6,  sx: 1.05, sy: 1.15 }
+      { x: -122, y: -38, ax: 7, ay: 7, sx: 0.9,  sy: 1.35 },
+      { x: 122,  y: -38, ax: 7, ay: 7, sx: 1.05, sy: 1.25 },
+      { x: -130, y: 20,  ax: 6, ay: 8, sx: 0.85, sy: 1.4  },
+      { x: 130,  y: 20,  ax: 6, ay: 8, sx: 0.95, sy: 1.3  },
+      { x: -84,  y: 62,  ax: 7, ay: 6, sx: 1.1,  sy: 1.15 },
+      { x: 84,   y: 62,  ax: 7, ay: 6, sx: 1.0,  sy: 1.2  },
+      { x: -72,  y: -58, ax: 6, ay: 5, sx: 0.95, sy: 1.1  },
+      { x: 72,   y: -58, ax: 6, ay: 5, sx: 1.05, sy: 1.15 }
     ];
 
     for (var i = 0; i < maxBubbles; i++) {
@@ -6853,7 +6864,7 @@
     try { if (window.localStorage) window.localStorage.removeItem(STORAGE_KEY); } catch (e) {}
     state = defaultState();
     closeModal();
-    var ids = ['viewAccount','viewUsername','viewMain','viewAuthName','viewAuthCode','viewChat','viewChatInfo','viewEditChannel','viewSettingDetail','viewGiftsShop','viewNftDetail','viewPremium','viewAdmin'];
+    var ids = ['viewAccount','viewUsername','viewMain','viewAuthName','viewAuthCode','viewChat','viewChatInfo','viewEditChannel','viewSettingDetail','viewGiftsShop','viewNftDetail','viewPremium','viewAdmin','viewCard','viewCall'];
     for (var i = 0; i < ids.length; i++) {
       var el = document.getElementById(ids[i]);
       el.classList.remove('slide-left');
